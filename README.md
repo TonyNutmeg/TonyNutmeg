@@ -1,16 +1,17 @@
-## Hi there 👋
+# Greetings, I'm TonyNutmeg
 
-<!--
-**TonyNutmeg/TonyNutmeg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer. Open source believer.
 
-Here are some ideas to get you started:
+### Tech I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Scala
+- Rust & Linux
+- Rust & WebAssembly
+- Python & pandas
+- Python & FastAPI
+
+### Spoken languages
+
+- Native Ukrainian, learning Thai
+
+_Feel free to reach out if something here resonates._
